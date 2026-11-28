@@ -1,4 +1,3 @@
-# Credit-Score-Analysis
 # Credit Score Analysis — End-to-End ML Pipeline, Local & AWS Deployment
 
 Multi-class credit score classification (**Good / Standard / Poor**) on a noisy tabular dataset,
